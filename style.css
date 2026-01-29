@@ -1,0 +1,152 @@
+/* ========== GLOBAL STYLES ========== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  margin: 0 auto;
+  background: var(--primary);
+  color: var(--onpage);
+  font: var(--body-font);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* ========== CONTAINER ========== */
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ========== HEADER ========== */
+
+h1 {
+  background-color: var(--secondary);
+  color: var(--onsecondary);
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+  font: var(--header-font);
+  border-radius: 5px;
+}
+
+h2 {
+  background-color: var(--detail);
+  color: #ffffff;
+  padding: 15px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  border-left: 5px solid var(--detail2);
+  font: var(--title-font);
+  border-radius: 3px;
+}
+
+h3 {
+  background-color: var(--tertiary);
+  color: var(--ontertiary);
+  padding: 10px;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  border-left: 3px solid var(--detail2);
+  font: var(--title-font);
+  border-radius: 3px;
+}
+
+/* ========== SECTIONS ========== */
+
+.section-wrapper {
+  background-color: transparent;
+  padding: 0;
+  margin-bottom: 20px;
+  border-radius: 5px;
+}
+
+.project-header {
+  padding: 20px;
+  margin-bottom: 0;
+  border-radius: 5px 5px 0 0;
+}
+
+.project-header h1 {
+  background-color: transparent;
+  color: inherit;
+  padding: 10px 0;
+  margin: 0;
+  border-radius: 0;
+  font: var(--header-font);
+}
+
+.project-content {
+  background-color: var(--primary);
+  padding: 20px;
+  margin-bottom: 0;
+  border-radius: 0 0 5px 5px;
+}
+
+.project-footer {
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 0;
+  text-align: center;
+}
+
+/* ========== TEXT ELEMENTS ========== */
+
+p {
+  padding: 10px 0;
+  line-height: 1.6;
+}
+
+/* ========== LISTS ========== */
+
+.project-files ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.project-files li {
+  padding: 8px;
+  margin: 5px 0;
+  background-color: var(--tertiary);
+  border-left: 3px solid var(--detail2);
+  padding-left: 15px;
+  border-radius: 3px;
+}
+
+/* ========== NAVIGATION ========== */
+
+.nav {
+  background-color: var(--secondary);
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav a {
+  color: var(--onsecondary);
+  text-decoration: none;
+  padding: 8px 15px;
+  background-color: var(--detail);
+  border-radius: 3px;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  font-size: 2.1rem;
+  text-align: center;
+}
+
+.nav a:hover {
+  background-color: var(--detail2);
+}
+

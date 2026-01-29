@@ -1,0 +1,19 @@
+/* Set up colour palette and fonts using variables */
+
+:root {
+  --primary: #352bbe;
+  --onprimary: #333333;
+  --secondary: #333333;
+  --onsecondary: #ffffff;
+  --tertiary: #f0f0f0;
+  --ontertiary: #333333;
+  --page: #f4f4f4;
+  --onpage: #333333;
+  --detail: #555555;
+  --detail2: #ff6b6b;
+
+  --body-font: 1rem Arial, sans-serif;
+  --header-font: lighter 2.5rem Arial, sans-serif;
+  --title-font: lighter 1.8rem Arial, sans-serif;
+  --quote-font: lighter 1.5rem Arial, sans-serif;
+}
